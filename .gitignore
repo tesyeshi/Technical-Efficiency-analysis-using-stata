@@ -1,0 +1,20 @@
+# Data (raw survey microdata should never be committed)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Stata artifacts
+*.log
+*.dta
+*.smcl
+*.gph
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+
+# Keep output tables/figures tracked (comment out if these should be regenerated only)
+!output/tables/*
+!output/figures/*
